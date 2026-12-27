@@ -1,0 +1,20 @@
+# Python / Node 缓存和依赖
+__pycache__/
+*.py[cod]
+node_modules/
+
+# 密钥、证书和本机运行状态
+.env
+.env.*
+*.pem
+*.key
+*.bin
+*.sqlite
+*.sqlite3
+*.log
+
+# 大文件与系统临时文件
+*.zip
+~$*
+.DS_Store
+Thumbs.db
